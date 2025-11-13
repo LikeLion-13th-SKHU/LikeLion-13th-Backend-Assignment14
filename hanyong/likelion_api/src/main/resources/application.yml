@@ -1,0 +1,12 @@
+server:
+  port: 8080
+  forward-headers-strategy: framework
+
+spring:
+  profiles:
+    active: prod
+
+movie:
+  api:
+    base-url: https://apis.data.go.kr/B551008/movie_v2
+    auth-key: ${MOVIE_API_KEY}
