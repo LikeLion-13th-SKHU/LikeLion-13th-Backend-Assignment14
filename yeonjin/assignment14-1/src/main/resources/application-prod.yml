@@ -1,0 +1,13 @@
+server:
+  port: 8080
+  forward-headers-strategy: framework
+
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+library:
+  api:
+    base-url: https://api.odcloud.kr/api
+    auth-key: #앱키
