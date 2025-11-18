@@ -1,0 +1,13 @@
+server:
+  port: 8080
+  forward-headers-strategy: framework
+
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+library:
+  api:
+    base-url: https://openapi.gg.go.kr/Poplitloanbook
+    auth-key: "3899b0159eee47749ddeb03b9c9ccf92" # API KEY
